@@ -20,13 +20,13 @@ The commands below assume that all eight Python files are in `scripts/`.
 | Script | Purpose |
 | --- | --- |
 | `01_gaze_preprocessing.py` | Read Tobii exports, check gaze quality, and extract fixations and trial-level features. |
-| `02_aoi_v3.py` | Map fixations to areas of interest (AOIs) and calculate dwell time and revisits. |
+| `02_aoi.py` | Map fixations to areas of interest (AOIs) and calculate dwell time and revisits. |
 | `03_build_dataset_v2.py` | Extract initial response times and merge behavioral, questionnaire, and gaze data. |
-| `04_model_A_v5_2.py` | Fit a baseline with 11 behavioral and task features plus 5 questionnaire-based predictors. |
-| `05_model_B_v7.py` | Add 7 initial-reading gaze features to the baseline. |
-| `06_model_C_v2.py` | Add 7 review-stage gaze features to Model B and compare all three feature sets. |
-| `07_supplement_v1.py` | Test combinations of questionnaire responses, gaze features, and initial confidence. |
-| `08_matched_v1.py` | Compare four feature sets using the same classification settings for each algorithm. |
+| `04_model_A.py` | Fit a baseline with 11 behavioral and task features plus 5 questionnaire-based predictors. |
+| `05_model_B.py` | Add 7 initial-reading gaze features to the baseline. |
+| `06_model_C.py` | Add 7 review-stage gaze features to Model B and compare all three feature sets. |
+| `07_supplement.py` | Test combinations of questionnaire responses, gaze features, and initial confidence. |
+| `08_matched.py` | Compare four feature sets using the same classification settings for each algorithm. |
 
 The main analyses use ridge regression for final confidence and logistic regression for answer accuracy. Nested leave-one-subject-out cross-validation keeps each test participant out of model fitting and hyperparameter selection.
 
