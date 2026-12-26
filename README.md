@@ -21,7 +21,7 @@ The commands below assume that all eight Python files are in `scripts/`.
 | --- | --- |
 | `01_gaze_preprocessing.py` | Read Tobii exports, check gaze quality, and extract fixations and trial-level features. |
 | `02_aoi.py` | Map fixations to areas of interest (AOIs) and calculate dwell time and revisits. |
-| `03_build_dataset_v2.py` | Extract initial response times and merge behavioral, questionnaire, and gaze data. |
+| `03_build_dataset.py` | Extract initial response times and merge behavioral, questionnaire, and gaze data. |
 | `04_model_A.py` | Fit a baseline with 11 behavioral and task features plus 5 questionnaire-based predictors. |
 | `05_model_B.py` | Add 7 initial-reading gaze features to the baseline. |
 | `06_model_C.py` | Add 7 review-stage gaze features to Model B and compare all three feature sets. |
