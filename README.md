@@ -1,17 +1,17 @@
-# Eye Tracking and Confidence in AI-Assisted Fact Checking
+# Beyond “Seeing Is Believing”: Visual Attention and Confidence Calibration in AI-Assisted Fact Verification
 
-**Fengyi & Jianing** · Computational Cognitive Science 3 · MSc in IT and Cognition  
+**Fengyi Zhuang& Jianing Liu** · Computational Cognitive Science 3 · MSc in IT and Cognition  
 University of Copenhagen · Autumn 2026
 
 ## Overview
 
-How does AI advice affect what people look at, which answers they choose, and how confident they feel? This project combines eye tracking with behavioral measures to study how people verify factual claims. We also test whether gaze data help predict final confidence and answer accuracy for participants the models have never seen.
+This project is inspired by [Sun et al. (2026)](https://arxiv.org/abs/2604.01741), extending the prior research on the relationship between eye movements and decision confidence in AI-assisted factual verification. How does AI advice affect what people pay attention to, which answers they choose, and how confident they are? This project combines eye tracking with behavioral measures to study how people verify factual claims. We also test whether gaze data help predict final confidence and answer accuracy for participants the models have never seen.
 
 ## Study design
 
-Each participant completed 12 questions from [StrategyQA](https://allenai.org/data/strategyqa), with four trials in each condition. Participants received correct AI advice, incorrect AI advice, or no advice. They first read the evidence and recorded an answer and confidence rating. They then reviewed the evidence before giving their final answer and confidence rating.
+Each participant completed 12 questions adapted from [StrategyQA](https://allenai.org/data/strategyqa), with four trials in each condition. Participants first read the evidence, the question and recorded an initial answer and confidence rating. Then they reviewed the evidence with or without AI advice before giving their final answer and confidence rating.
 
-We recorded gaze during initial reading (Stage 1) and review (Stage 2). On trials with AI advice, participants also identified information they felt had influenced their decisions. This allows us to compare reported influence with attention to specific passages.
+We recorded gaze during initial reading (Stage 1) and review (Stage 2). On trials with AI advice, participants also located information they felt had influenced their decisions. This allows us to compare reported influence with attention to specific passages.
 
 ## Analysis scripts
 
