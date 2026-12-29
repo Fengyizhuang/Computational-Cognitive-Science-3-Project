@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""CCS3 | py -m pip install pandas
-py 01_gaze_preprocessing.py [data_folder] [--workers 1] [--samples]
-Place Participant*.zip beside this script or in its data subfolder.
-Optional --samples writes compressed, per-participant sample tables.
-"""
 import argparse
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime
