@@ -1,8 +1,3 @@
-"""CCS3 Step 03 | Python 3.10+
-py -m pip install pandas numpy openpyxl
-py 03_build_dataset_v2.py "所有材料.zip"
-也可传入解压后的根目录。默认从脚本旁读取，结果写入新目录。
-"""
 import argparse
 import re
 from contextlib import ExitStack
