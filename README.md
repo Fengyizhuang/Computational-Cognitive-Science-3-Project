@@ -61,6 +61,14 @@ python ./08_matched.py "$master"
 python ./09_analysis.py "$master" "$private/analysis"
 python ./10_material_figures.py "$aoi/aoi_check.html" "$aoi/aoi_bounds.csv" "$private/figures"
 ```
+## Results
+
+A visual summary of the behavioural, eye-tracking and
+predictive modelling results is presented below.
+
+[![Study results](Results_overview.png)](Results.ipynb)
+
+For further details, see the [Results Notebook](Results.ipynb).
 
 To check the saved predictions from Steps 06–08, run the optional command below. Add `--base-only` if you have only the trial table and Step 06 confidence predictions.
 
